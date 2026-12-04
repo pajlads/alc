@@ -341,6 +341,9 @@ filtered_varbits = [
     4177, # varbit BANK_TAB_7
 
     4119, # varbit PRAYER_RETRIBUTION
+
+    14022, # varbit PVPA_TRANSMIT_CHALLENGEORBATTLEAREA
+    14192, # varbit CURRENT_HINT_ARROW
 ]
 
 filtered_varps = [
